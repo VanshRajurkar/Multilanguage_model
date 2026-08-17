@@ -1,0 +1,93 @@
+[
+  {
+    "chunk_id": 0,
+    "text": "Multilingual RAG Test Document\nSample document for testing English, Hindi, Marathi and other multilingual retrieval.",
+    "source": "multilingual_rag_test_documents.docx",
+    "page": null,
+    "language": "unknown"
+  },
+  {
+    "chunk_id": 1,
+    "text": "Dharma can mean duty, ethical conduct, righteousness, or a principle of order. The meaning depends on the philosophical and cultural context.",
+    "source": "multilingual_rag_test_documents.docx",
+    "page": null,
+    "language": "english"
+  },
+  {
+    "chunk_id": 2,
+    "text": "धर्म का अर्थ संदर्भ के अनुसार कर्तव्य, नैतिक आचरण, सदाचार या जीवन के उचित मार्ग से संबंधित हो सकता है।",
+    "source": "multilingual_rag_test_documents.docx",
+    "page": null,
+    "language": "hindi"
+  },
+  {
+    "chunk_id": 3,
+    "text": "धर्माचा अर्थ संदर्भानुसार कर्तव्य, नैतिक आचरण, सदाचार किंवा जीवनातील योग्य मार्ग असा होऊ शकतो.",
+    "source": "multilingual_rag_test_documents.docx",
+    "page": null,
+    "language": "marathi"
+  },
+  {
+    "chunk_id": 4,
+    "text": "धर्मः सन्दर्भानुसारं कर्तव्यस्य, सदाचारस्य, न्यायस्य वा अर्थे प्रयुज्यते।",
+    "source": "multilingual_rag_test_documents.docx",
+    "page": null,
+    "language": "sanskrit"
+  },
+  {
+    "chunk_id": 5,
+    "text": "ধর্ম শব্দটি প্রসঙ্গ অনুযায়ী কর্তব্য, নৈতিক আচরণ, ন্যায় বা জীবনের সঠিক পথ বোঝাতে পারে।",
+    "source": "multilingual_rag_test_documents.docx",
+    "page": null,
+    "language": "bengali"
+  },
+  {
+    "chunk_id": 6,
+    "text": "ધર્મનો અર્થ સંદર્ભ પ્રમાણે કર્તવ્ય, નૈતિક આચરણ, સદાચાર અથવા જીવનના યોગ્ય માર્ગ તરીકે થઈ શકે છે.",
+    "source": "multilingual_rag_test_documents.docx",
+    "page": null,
+    "language": "gujarati"
+  },
+  {
+    "chunk_id": 7,
+    "text": "தர்மம் என்பது சூழ்நிலைக்கு ஏற்ப கடமை, ஒழுக்கம், நேர்மை அல்லது வாழ்க்கையின் சரியான பாதையை குறிக்கலாம்.",
+    "source": "multilingual_rag_test_documents.docx",
+    "page": null,
+    "language": "tamil"
+  },
+  {
+    "chunk_id": 8,
+    "text": "ధర్మం అనేది సందర్భాన్ని బట్టి కర్తవ్యం, నైతిక ప్రవర్తన, నీతి లేదా జీవితంలో సరైన మార్గం అనే అర్థాలను కలిగి ఉండవచ్చు.",
+    "source": "multilingual_rag_test_documents.docx",
+    "page": null,
+    "language": "telugu"
+  },
+  {
+    "chunk_id": 9,
+    "text": "ಧರ್ಮವು ಸಂದರ್ಭಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಕರ್ತವ್ಯ, ನೈತಿಕ ನಡೆ, ಸನ್ಮಾರ್ಗ ಅಥವಾ ಜೀವನದ ಸರಿಯಾದ ಮಾರ್ಗವನ್ನು ಸೂಚಿಸಬಹುದು.",
+    "source": "multilingual_rag_test_documents.docx",
+    "page": null,
+    "language": "kannada"
+  },
+  {
+    "chunk_id": 10,
+    "text": "ധർമ്മം എന്നത് സാഹചര്യത്തെ ആശ്രയിച്ച് കടമ, നൈതിക പെരുമാറ്റം, നീതി അല്ലെങ്കിൽ ജീവിതത്തിലെ ശരിയായ മാർഗം എന്നർത്ഥം വരാം.",
+    "source": "multilingual_rag_test_documents.docx",
+    "page": null,
+    "language": "malayalam"
+  },
+  {
+    "chunk_id": 11,
+    "text": "ਧਰਮ ਦਾ ਅਰਥ ਸੰਦਰਭ ਅਨੁਸਾਰ ਫਰਜ਼, ਨੈਤਿਕ ਆਚਰਨ, ਨੇਕੀ ਜਾਂ ਜੀਵਨ ਦੇ ਸਹੀ ਮਾਰਗ ਨਾਲ ਹੋ ਸਕਦਾ ਹੈ।",
+    "source": "multilingual_rag_test_documents.docx",
+    "page": null,
+    "language": "punjabi"
+  },
+  {
+    "chunk_id": 12,
+    "text": "دھرم کا مطلب سیاق و سباق کے مطابق فرض، اخلاقی رویہ، نیکی یا زندگی کے درست راستے سے متعلق ہو سکتا ہے۔",
+    "source": "multilingual_rag_test_documents.docx",
+    "page": null,
+    "language": "urdu"
+  }
+]
